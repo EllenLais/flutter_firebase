@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "170757725467",
+    "project_id": "flutter-fire-example-ellen",
+    "storage_bucket": "flutter-fire-example-ellen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170757725467:android:285f2784f149091d9307be",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI7ecc2r3ba4rRe1SmqEHGw7NESDjo8ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
